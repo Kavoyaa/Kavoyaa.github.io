@@ -3,7 +3,7 @@
     --primary-dark: #5d4a14;
     --secondary: #9a9fad;
     --background: #1f2126;
-    --background-shadow: #0d0e14;
+    --background-shadow: #111116;
     --highlight: #c5c8cc;
     --highlight-dark: #5d5f61;
     --background-light: #48484d;
@@ -59,7 +59,7 @@ hr {
 
 .right-pane {
     padding-top: 13vh;
-    margin-left: 34vw;
+    margin-left: 35vw;
     /* background-color: blue; */
     padding-left: 12vw;
     padding-right: 7vw;
@@ -114,13 +114,13 @@ hr {
 .three-d-yellow {
     filter: drop-shadow(1px 1px var(--primary-dark))
             drop-shadow(1px 1px var(--primary-dark))
-            drop-shadow(5px 6px 8px var(--background-shadow));
+            drop-shadow(5px 6px 9px var(--background-shadow));
 }
 
 .three-d-white {
     filter: drop-shadow(1px 1px var(--highlight-dark))
             drop-shadow(1px 1px var(--highlight-dark))
-            drop-shadow(5px 6px 8px var(--background-shadow));
+            drop-shadow(5px 6px 9px var(--background-shadow));
 }
 
 .underline {
@@ -148,7 +148,7 @@ hr {
     gap: 3.5px;
     /* margin-top: 30px; */
     /* border: 1px solid var(--background-light); */
-    background-color: var(--background);
+    background-color: color-mix(in srgb, var(--secondary) 6%, var(--background) 94%);
     /* background-color: color-mix(in srgb, var(--background) 90%, #000 10%); */
     /* background-color: color-mix(in srgb, var(--background-light) 40%, var(--background) 60%); */
     padding-top: 10px;
@@ -156,8 +156,13 @@ hr {
     padding-left: 12px;
     padding-right: 12px;
     border-radius: 5px;
-    border: 2px solid color-mix(in srgb, var(--background-light) 60%, var(--background) 40%);
+    border: 1px solid color-mix(in srgb, var(--secondary) 25%, var(--background) 75%);
     /* line-height: 2.5ch; */
+}
+
+.project:hover {
+    background-color: color-mix(in srgb, var(--secondary) 9%, var(--background) 91%);
+    border: 1px solid color-mix(in srgb, var(--secondary) 29%, var(--background) 71%);
 }
 
 .project-name {
@@ -180,10 +185,12 @@ hr {
 .tag {
     background-color: color-mix(in srgb, var(--primary-dark) 40%, transparent 60%);
     color: var(--primary);
-    padding-left: 6px;
-    padding-right: 6px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-left: 5px;
+    padding-right: 5px;
     font-size: 12px;
-    border-radius: 5px;
+    border-radius: 4px;
     margin: 0;
 }
 
